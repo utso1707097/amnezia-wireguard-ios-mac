@@ -1,0 +1,60 @@
+{
+  "originHash" : "6b44f9abde3707b5ec0be9a8ccb3f7e63807f75cfbdd5d15c913f3bec323bdb8",
+  "pins" : [
+    {
+      "identity" : "lottie-spm",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/airbnb/lottie-spm.git",
+      "state" : {
+        "revision" : "b842598f1295f3ffa1475b1580672d1fe5b83580",
+        "version" : "4.5.0"
+      }
+    },
+    {
+      "identity" : "parallaxswiftui",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Priva28/ParallaxSwiftUI",
+      "state" : {
+        "revision" : "b2bde7ec73e2d6f3d960aa14a125bd9f1f7fa605",
+        "version" : "1.0.5"
+      }
+    },
+    {
+      "identity" : "sentry-cocoa",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/getsentry/sentry-cocoa.git",
+      "state" : {
+        "revision" : "5575af93efb776414f243e93d6af9f6258dc539a",
+        "version" : "8.36.0"
+      }
+    },
+    {
+      "identity" : "swiftyjson",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/SwiftyJSON/SwiftyJSON.git",
+      "state" : {
+        "revision" : "af76cf3ef710b6ca5f8c05f3a31307d44a3c5828",
+        "version" : "5.0.2"
+      }
+    },
+    {
+      "identity" : "swiftyuserdefaults",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/sunshinejr/SwiftyUserDefaults.git",
+      "state" : {
+        "revision" : "f66bcd04088582c8fbb5cb8554d577e303bae396",
+        "version" : "5.3.0"
+      }
+    },
+    {
+      "identity" : "tenjin-ios-spm",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/tenjin/tenjin-ios-spm",
+      "state" : {
+        "revision" : "0f92d4de5ed1f6099f6bb6d6976ddc6e6d9c39bb",
+        "version" : "1.14.7"
+      }
+    }
+  ],
+  "version" : 3
+}

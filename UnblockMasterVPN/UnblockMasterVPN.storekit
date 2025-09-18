@@ -1,0 +1,332 @@
+{
+  "appPolicies" : {
+    "eula" : "",
+    "policies" : [
+      {
+        "locale" : "en_US",
+        "policyText" : "",
+        "policyURL" : ""
+      }
+    ]
+  },
+  "identifier" : "15959C72",
+  "nonRenewingSubscriptions" : [
+
+  ],
+  "products" : [
+
+  ],
+  "settings" : {
+    "_applicationInternalID" : "1384170220",
+    "_compatibilityTimeRate" : {
+      "3" : 6
+    },
+    "_developerTeamID" : "A92GHVH6ST",
+    "_failTransactionsEnabled" : false,
+    "_lastSynchronizedDate" : 768236088.03413606,
+    "_locale" : "en_US",
+    "_storefront" : "USA",
+    "_storeKitErrors" : [
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Load Products"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Purchase"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Verification"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "App Store Sync"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Subscription Status"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "App Transaction"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Manage Subscriptions Sheet"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Refund Request Sheet"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Offer Code Redeem Sheet"
+      }
+    ],
+    "_timeRate" : 1003
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "20453803",
+      "localizations" : [
+
+      ],
+      "name" : "Unlimited VPN Subscription",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "3.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "1384211271",
+          "introductoryOffer" : {
+            "internalID" : "81176BAF",
+            "numberOfPeriods" : 1,
+            "paymentMode" : "free",
+            "subscriptionPeriod" : "P1W"
+          },
+          "localizations" : [
+            {
+              "description" : "Hiçbir limit olmadan VPN'e bağlanın",
+              "displayName" : "Aylık Sınırsız VPN Aboneliği",
+              "locale" : "tr"
+            },
+            {
+              "description" : "Connect VPN without limits",
+              "displayName" : "Unlimited VPN Monthly Plan",
+              "locale" : "en_US"
+            },
+            {
+              "description" : "无限制地连接VPN。取消阻止互联网",
+              "displayName" : "无限的VPN月度计划",
+              "locale" : "zh_Hans"
+            },
+            {
+              "description" : "无限制连接 VPN",
+              "displayName" : "包月套餐",
+              "locale" : "zh_Hans"
+            },
+            {
+              "description" : "Conectar VPN sem limites",
+              "displayName" : "Plano Mensal",
+              "locale" : "pt_BR"
+            },
+            {
+              "description" : "Kết nối VPN không giới hạn",
+              "displayName" : "Gói Hàng Tháng",
+              "locale" : "vi"
+            },
+            {
+              "description" : "Connetti VPN senza limiti",
+              "displayName" : "Piano Mensile",
+              "locale" : "it"
+            },
+            {
+              "description" : "VPN ohne Einschränkungen verbinden",
+              "displayName" : "Monatsabo",
+              "locale" : "de"
+            },
+            {
+              "description" : "बिना किसी सीमा के वीपीएन कनेक्ट करें",
+              "displayName" : "मासिक योजना",
+              "locale" : "hi"
+            },
+            {
+              "description" : "Подключить VPN без ограничений",
+              "displayName" : "Месячный план",
+              "locale" : "ru"
+            },
+            {
+              "description" : "اتصال VPN بدون حدود",
+              "displayName" : "الخطة الشهرية",
+              "locale" : "ar"
+            },
+            {
+              "description" : "無制限で VPN に接続",
+              "displayName" : "月額プラン",
+              "locale" : "ja"
+            },
+            {
+              "description" : "Connecter le VPN sans limites",
+              "displayName" : "Forfait Mensuel",
+              "locale" : "fr"
+            },
+            {
+              "description" : "Połącz VPN bez ograniczeń",
+              "displayName" : "Plan Miesięczny",
+              "locale" : "pl"
+            },
+            {
+              "description" : "제한 없이 VPN 연결",
+              "displayName" : "월간 요금제",
+              "locale" : "ko"
+            }
+          ],
+          "productID" : "unblockmonthly",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "Unblock Monthly Subscription",
+          "subscriptionGroupID" : "20453803",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : [
+
+          ]
+        },
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "1.99",
+          "familyShareable" : false,
+          "groupNumber" : 3,
+          "internalID" : "6745516190",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "Kết nối VPN không giới hạn",
+              "displayName" : "Gói Hàng Tuần",
+              "locale" : "vi"
+            },
+            {
+              "description" : "Connect VPN without limits",
+              "displayName" : "Weekly Plan",
+              "locale" : "en_US"
+            },
+            {
+              "description" : "Sınırsız VPN'e Bağlan",
+              "displayName" : "Haftalık Plan",
+              "locale" : "tr"
+            },
+            {
+              "description" : "VPN ohne Einschränkungen verbinden",
+              "displayName" : "Wochenabo",
+              "locale" : "de"
+            },
+            {
+              "description" : "Подключить VPN без ограничений",
+              "displayName" : "Недельный план",
+              "locale" : "ru"
+            },
+            {
+              "description" : "제한 없이 VPN 연결",
+              "displayName" : "주간 요금제",
+              "locale" : "ko"
+            },
+            {
+              "description" : "无限制连接 VPN",
+              "displayName" : "包周套餐",
+              "locale" : "zh_Hans"
+            },
+            {
+              "description" : "Połącz VPN bez ograniczeń",
+              "displayName" : "Plan Tygodniowy",
+              "locale" : "pl"
+            },
+            {
+              "description" : "اتصال VPN بدون حدود",
+              "displayName" : "الخطة الأسبوعية",
+              "locale" : "ar"
+            },
+            {
+              "description" : "Conectar VPN sem limites",
+              "displayName" : "Plano Semanal",
+              "locale" : "pt_BR"
+            },
+            {
+              "description" : "Connetti VPN senza limiti",
+              "displayName" : "Piano Settimanale",
+              "locale" : "it"
+            },
+            {
+              "description" : "Connecter le VPN sans limites",
+              "displayName" : "Forfait Hebdomadaire",
+              "locale" : "fr"
+            },
+            {
+              "description" : "बिना किसी सीमा के वीपीएन कनेक्ट करें",
+              "displayName" : "साप्ताहिक योजना",
+              "locale" : "hi"
+            },
+            {
+              "description" : "無制限で VPN に接続",
+              "displayName" : "週間プラン",
+              "locale" : "ja"
+            }
+          ],
+          "productID" : "unblockweekly",
+          "recurringSubscriptionPeriod" : "P1W",
+          "referenceName" : "Unblock Weekly",
+          "subscriptionGroupID" : "20453803",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : [
+
+          ]
+        },
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "19.99",
+          "familyShareable" : false,
+          "groupNumber" : 2,
+          "internalID" : "1384214604",
+          "introductoryOffer" : {
+            "internalID" : "C8C7978C",
+            "numberOfPeriods" : 1,
+            "paymentMode" : "free",
+            "subscriptionPeriod" : "P1W"
+          },
+          "localizations" : [
+            {
+              "description" : "Yıllık Abonelikte %50 İndirimden Faydalanın",
+              "displayName" : "Yıllık Sınırsız VPN Aboneliği",
+              "locale" : "tr"
+            },
+            {
+              "description" : "Save 50% on Yearly Subscription",
+              "displayName" : "Unlimited VPN Yearly Plan",
+              "locale" : "en_US"
+            },
+            {
+              "description" : "无限制地连接VPN。取消阻止互联网",
+              "displayName" : "每年无限的VPN",
+              "locale" : "zh_Hans"
+            }
+          ],
+          "productID" : "unblockyearlysub",
+          "recurringSubscriptionPeriod" : "P1Y",
+          "referenceName" : "Unblock Yearly",
+          "subscriptionGroupID" : "20453803",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : [
+
+          ]
+        }
+      ]
+    }
+  ],
+  "version" : {
+    "major" : 4,
+    "minor" : 0
+  }
+}
